@@ -1,9 +1,18 @@
-import { Module } from '../types';
+import type { Module } from '../types';
 
 export const BRAND_INFO = {
   organization: '亞馬遜國家山岳協會',
   enName: 'Amazon Alpine Association',
   brandUrl: 'https://amazon-hike.com/intro',
+  pageUrl: 'https://amazon-hike.com/chapter17/',
+  siteUrl: 'https://amazon-hike.com/',
+  introUrl: 'https://amazon-hike.com/intro',
+  ogImage: 'https://amazon-hike.com/chapter17/og-image.png',
+  seoTitle: '登山出團標準作業流程(SOP)｜領隊 10 階段檢核表 - 亞馬遜國家山岳協會',
+  seoDescription: '亞馬遜國家山岳協會出團標準作業流程(SOP):涵蓋招募宣導、隊員審核、接駁與隊形編排、陸空後勤與緊急應變、出發前氣象決策 5 大模組、10 個階段,附領隊檢核表與公版範本,協助登山團隊落實風險預告與安全管理。',
+  datePublished: '2026-09-17',
+  dateModified: '2026-09-29',
+  logoUrl: '', // 若為空字串,JSON-LD 不要輸出 logo 欄位
   title: '亞馬遜國家山岳協會｜出團標準作業流程',
   subtitle: '高山團隊領隊培訓與安全管理教案',
   corePillars: [

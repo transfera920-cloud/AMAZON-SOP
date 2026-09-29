@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://amazon-hike.com/chapter17/sitemap.xml

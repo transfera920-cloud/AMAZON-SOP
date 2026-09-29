@@ -9,13 +9,22 @@ import { SearchModal } from './components/SearchModal';
 import { Footer } from './components/Footer';
 import { useChecklistStorage } from './hooks/useChecklistStorage';
 import { Stage, ViewMode } from './types';
-import { SOP_MODULES } from './data/sopData';
+import { BRAND_INFO, SOP_MODULES } from './data/sopData';
 
 export default function App() {
   const [currentView, setCurrentView] = useState<ViewMode>('modules');
   const [selectedStage, setSelectedStage] = useState<Stage | null>(null);
   const [isToolsOpen, setIsToolsOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+
+  // Sync document.title with active stage or revert to seoTitle
+  useEffect(() => {
+    if (currentView === 'stage' && selectedStage) {
+      document.title = `${selectedStage.title}｜出團標準作業流程 - 亞馬遜國家山岳協會`;
+    } else {
+      document.title = BRAND_INFO.seoTitle;
+    }
+  }, [currentView, selectedStage]);
 
   const {
     checkedMap,

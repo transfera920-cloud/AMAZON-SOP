@@ -41,6 +41,9 @@ export const Footer: React.FC = () => {
             ※ 本教案供領隊教育培訓、出團前檢核與團隊安全準備使用。高山環境多變，各項氣象與醫療建議均屬安全提醒，領隊應依據實地現況與專業判斷採取最高安全準則處置。
           </p>
           <p>
+            最後更新：<time dateTime={BRAND_INFO.dateModified}>{BRAND_INFO.dateModified}</time>
+          </p>
+          <p>
             © {new Date().getFullYear()} {BRAND_INFO.organization} {BRAND_INFO.enName}. 版權所有。
           </p>
         </div>
