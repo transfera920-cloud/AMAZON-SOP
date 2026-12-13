@@ -7,6 +7,7 @@ import { FullChecklistView } from './components/FullChecklistView';
 import { LeaderToolsModal } from './components/LeaderToolsModal';
 import { SearchModal } from './components/SearchModal';
 import { Footer } from './components/Footer';
+import {SummaryField,FaqAuthor} from './components/UpgradeSections';
 import { useChecklistStorage } from './hooks/useChecklistStorage';
 import { Stage, ViewMode } from './types';
 import { BRAND_INFO, SOP_MODULES } from './data/sopData';
@@ -75,7 +76,7 @@ export default function App() {
         totalStagesCount={totalStagesCount}
         overallPercent={overallPercent}
         onResetChecklist={resetAll}
-      />
+      /><SummaryField />
 
       {/* Core Principles & Association Subtitle */}
       <CorePillarsBar />
@@ -130,7 +131,7 @@ export default function App() {
       />
 
       {/* Footer */}
-      <Footer />
+      <FaqAuthor /><Footer />
     </div>
   );
 }
